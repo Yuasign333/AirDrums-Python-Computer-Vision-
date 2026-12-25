@@ -1,4 +1,4 @@
-# AI Air Drums (work in progress)
+# AI Air Drums
 
 Play a virtual drum kit with your webcam. This is my first personal project experimenting with AI and computer vision, so it is **unfinished** and still rough in places.
 
