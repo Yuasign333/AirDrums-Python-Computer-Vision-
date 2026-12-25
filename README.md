@@ -2,6 +2,15 @@
 
 Play a virtual drum kit with your webcam. This is my first personal project experimenting with AI and computer vision, so it is **unfinished** and still rough in places.
 
+<img width="1902" height="1093" alt="image" src="https://github.com/user-attachments/assets/e3f6775b-9a80-48ac-ab39-1548698bf277" />
+
+<img width="1578" height="1071" alt="image" src="https://github.com/user-attachments/assets/c972dbf2-933c-47c0-81a2-f7ea3854d78a" />
+
+<img width="1917" height="948" alt="image" src="https://github.com/user-attachments/assets/9366df39-fde5-43e1-88b9-30e2394e4ba9" />
+
+
+
+
 ## Features
 
 - Real-time hand tracking with 21 landmarks per hand (MediaPipe)
@@ -63,3 +72,11 @@ python air_drums.py
 
 - Hand and pose tracking: [MediaPipe](https://github.com/google-ai-edge/mediapipe)
 - Drum samples: [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) sample library (CC0)
+
+
+Sample Video:
+
+[screen-capture (22).webm](https://github.com/user-attachments/assets/cc48b8d4-b80e-4364-8623-828a917d8e53)
+
+
+
